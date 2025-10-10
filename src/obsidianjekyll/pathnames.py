@@ -26,7 +26,7 @@ class PathNames(object):
     """Collect Jekyll file pathnames from an Obsidian vault."""
 
     # List of patterns to include.
-    _default_to_inc = ['*.md', '*.png', '*.jpg', '*.html', ]
+    _default_to_inc = ['*.md', '*.png', '*.jpg', '*.html', '*.pdf', ]
     # List of patterns to exclude.
     _default_to_exc = ['**/.git*/**', '**/docs/**', '**/src/**', '**/README.md',]
 

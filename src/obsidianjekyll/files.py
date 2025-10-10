@@ -273,7 +273,7 @@ class Files(object):
         return False
 
     # from collections.abc import Sequence
-    """Return True if v is a 1D list with element of  the same type."""
+    """Return True if v is a 1D list with element of the same type."""
     _sortable = lambda v: v \
         and isinstance(v, list) and not isinstance(v[0], list) \
         and all(isinstance(x, type(v[0])) for x in v)
