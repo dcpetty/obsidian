@@ -16,6 +16,7 @@ Kerri Murphy wrote:
 - [https://github.com/search?q=datasets&type=repositories](https://github.com/search?q=datasets&type=repositories) — Github search for datasets within repositories
 - [https://datasetsearch.research.google.com/](https://datasetsearch.research.google.com/) — Google dataset search
 <br><br>
+- [https://opendata.org/](https://opendata.org/) An open-entity graph through an open-source gateway '...to a global directory of organizations, addresses, locations, and people' — as an example pictured [here](https://en.wikipedia.org/wiki/Open_data) (2014).
 - [https://data.boston.gov/](https://data.boston.gov/) — The City of Boston has some great ones
 - [https://datausa.io/](https://datausa.io/) — Data USA (and [https://datausa.io/visualize](https://datausa.io/visualize))
 - [https://educationtocareer.data.mass.gov/browse](https://educationtocareer.data.mass.gov/browse) — The *Massachusetts Data to Career Research and Data Hub* is a dashboard that includes datasets and tools for analyzing MA public-school data.
