@@ -1,3 +1,7 @@
+---
+category: Education
+---
+
 # G&Ouml;DEL'S LEMMA AND APPLICATIONS IN FIRST ORDER LISP
 
 **John McCarthy**
@@ -117,3 +121,5 @@ Cartwright, Robert and John McCarthy (1979): "Recursive Programs as Functions in
 - Equation (a2) has an unbalanced closing parenthesis in the original; I left it as McCarthy typed it.
 - The `.if false` block in the source (a commented-out copy of `(" (λ (P) (b (DIAG P))))`) is omitted.
 - Spacing in the (a4) derivation chain was originally aligned with PUB's `∂(15)=` column command; here it's aligned by hand.
+
+#Lisp
