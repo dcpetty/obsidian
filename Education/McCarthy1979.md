@@ -9,9 +9,9 @@ Artificial Intelligence Laboratory, Computer Science Department
 Stanford University, Stanford, California 94305
 ARPANET: MCCARTHY@SU-AI
 
-*Source: `GOEDEL[W79,JMC]`, SAIL archive, file dated 1979-01-17 ([https://saildart.org/GOEDEL[W79,JMC]](https://saildart.org/GOEDEL[W79,JMC])). Converted from [PUB](https://www.saildart.org/PUB.TES[S,DOC]) markup to Markdown. Text is McCarthy's; equation labels (a1 to a7) are the original PUB labels.*
+*Source: `GOEDEL[W79,JMC]`, SAIL archive, file dated 1979-01-17 ([https://saildart.org/GOEDEL[W79,JMC]](https://saildart.org/GOEDEL[W79,JMC])). Converted from [PUB](https://www.saildart.org/PUB.TES[S,DOC]) markup to [Markdown](https://en.wikipedia.org/wiki/Markdown). Text is McCarthy's; equation labels (a1 to a7) are the original PUB labels.*
 
-<hr>
+## [The Diagonalization Lemma](https://plato.stanford.edu/entries/goedel-incompleteness/sup2.html)
 
 The object of this note is to give a compact treatment of Goedel's Lemma in an axiomatization of Lisp in a first order logic fortified by first order lambda notation. The Lisp Goedel numbering [is] trivial by letting expressions be their own Goedel numbers, and the first order lambdas enable one to avoid the circumlocutions of the conventional treatment. The circumlocutions arise from the fact that Goedel's lemma is really about the application of first order predicate expressions to themselves, but a logic not admitting complex predicate expressions has to get around this fact by using wffs with one free variable and taking this variable to be *x* or some other standard name.
 
