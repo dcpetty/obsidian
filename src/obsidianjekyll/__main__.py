@@ -105,7 +105,7 @@ if __name__ == '__main__':
     if any((is_idle, is_pycharm, is_jupyter,)):
         logger.debug(f"logpath: {log_path()}")
         tests = [
-            ['obsidianjekyll.py', '..', '../docs/', '-v', ],
+            ['obsidianjekyll.py', '..', '../docs/', ],  # '-v',
             # ['obsidianjekyll.py', '-?', ],
         ]
         for test in tests:
